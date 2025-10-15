@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://ct7pvupldkei5"]
 
-[ext_resource type="Script" uid="uid://clkfte6q6lhq4" path="res://UI/Components/KeybindItem.gd" id="1_1rkxe"]
+[ext_resource type="Script" uid="uid://clkfte6q6lhq4" path="res://UI/Components/KeybindItem.cs" id="1_1rkxe"]
 [ext_resource type="Theme" uid="uid://u5qnpgxqykiv" path="res://UI/Themes/dark/theme.tres" id="1_cuavq"]
 
 [node name="KeybindItem" type="HBoxContainer"]

@@ -9,32 +9,32 @@ public class Settings : Node
 {
 	 
 	// -------------------------------------------------------------------------------------------------
-	public const string SETTINGSSection 					:= "settings"
-	public const string KEYBINDINGSSection				:= "keybindings"
+	public const string SETTINGSSection 					= "settings"
+	public const string KEYBINDINGSSection				= "keybindings"
 	
 	// -------------------------------------------------------------------------------------------------
-	public const string GENERALPressureSensitivity 		:= "general_pressure_sensitvity"
-	public const string GENERALConstantPressure			:= "general_constant_pressure"
-	public const string GENERALStabilizerStrength		:= "general_stabilizer_strength"
-	public const string GENERALDefaultBrushSize 		:= "general_default_brush_size"
-	public const string GENERALDefaultProjectDir		:= "general_default_project_dir"
-	public const string GENERALLanguage					:= "general_language"
-	public const string GENERALToolPressure				:= "general_tool_pressure"
-	public const string GENERALTabletDriver 			:= "general_tablet_driver"
-	public const string COLORPaletteUuidLastUsed		:= "general_color_palette_uuid_last_used" // TODO: move this to state.cfg
+	public const string GENERALPressureSensitivity 		= "general_pressure_sensitvity"
+	public const string GENERALConstantPressure			= "general_constant_pressure"
+	public const string GENERALStabilizerStrength		= "general_stabilizer_strength"
+	public const string GENERALDefaultBrushSize 		= "general_default_brush_size"
+	public const string GENERALDefaultProjectDir		= "general_default_project_dir"
+	public const string GENERALLanguage					= "general_language"
+	public const string GENERALToolPressure				= "general_tool_pressure"
+	public const string GENERALTabletDriver 			= "general_tablet_driver"
+	public const string COLORPaletteUuidLastUsed		= "general_color_palette_uuid_last_used" // TODO: move this to state.cfg
 	
 	// -------------------------------------------------------------------------------------------------
-	public const string APPEARANCETheme 					:= "appearance_theme"
-	public const string APPEARANCEUiScaleMode  		:= "appearance_ui_scale_mode"
-	public const string APPEARANCEUiScale				:= "appearance_ui_scale"
-	public const string APPEARANCEGridPattern			:= "appearance_grid_pattern"
-	public const string APPEARANCEGridSize				:= "appearance_grid_size"
-	public const string APPEARANCECanvasColor 			:= "appearance_canvas_color"
+	public const string APPEARANCETheme 					= "appearance_theme"
+	public const string APPEARANCEUiScaleMode  		= "appearance_ui_scale_mode"
+	public const string APPEARANCEUiScale				= "appearance_ui_scale"
+	public const string APPEARANCEGridPattern			= "appearance_grid_pattern"
+	public const string APPEARANCEGridSize				= "appearance_grid_size"
+	public const string APPEARANCECanvasColor 			= "appearance_canvas_color"
 	
 	// -------------------------------------------------------------------------------------------------
-	public const string RENDERINGForegroundFps			:= "rendering_foreground_fps"
-	public const string RENDERINGBackgroundFps			:= "rendering_background_fps"
-	public const string RENDERINGBrushRounding			:= "rendering_brush_rounding"
+	public const string RENDERINGForegroundFps			= "rendering_foreground_fps"
+	public const string RENDERINGBackgroundFps			= "rendering_background_fps"
+	public const string RENDERINGBrushRounding			= "rendering_brush_rounding"
 	
 	// -------------------------------------------------------------------------------------------------
 	public var _configFile  = new ConfigFile()

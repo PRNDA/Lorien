@@ -1,6 +1,6 @@
 [gd_scene load_steps=20 format=3 uid="uid://dsfivcktd8k5d"]
 
-[ext_resource type="Script" uid="uid://bsjuavuhr3k6" path="res://Misc/Player/Player.gd" id="1"]
+[ext_resource type="Script" uid="uid://bsjuavuhr3k6" path="res://Misc/Player/Player.cs" id="1"]
 [ext_resource type="Texture2D" uid="uid://ffgv0s7vrro5" path="res://Assets/Player/p1_stand.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://cqyukg3uuycf4" path="res://Assets/Player/p1_jump.png" id="3"]
 [ext_resource type="Texture2D" uid="uid://dwuysgyc8j82w" path="res://Assets/Player/p1_walk/p1_walk08.png" id="4"]

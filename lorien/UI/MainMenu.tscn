@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://c41oe1lt7u6r8"]
 
 [ext_resource type="Theme" uid="uid://u5qnpgxqykiv" path="res://UI/Themes/dark/theme.tres" id="1"]
-[ext_resource type="Script" uid="uid://cr3uhyy8hrnpx" path="res://UI/MainMenu.gd" id="2"]
+[ext_resource type="Script" uid="uid://cr3uhyy8hrnpx" path="res://UI/MainMenu.cs" id="2"]
 
 [node name="MainMenu" type="PopupMenu"]
 visible = true

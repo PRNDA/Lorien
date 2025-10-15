@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://by1hug8oa5vft"]
 
-[ext_resource type="Script" uid="uid://b2qdkdaq6yeyg" path="res://UI/Dialogs/UnsavedChangesDialog.gd" id="1"]
+[ext_resource type="Script" uid="uid://b2qdkdaq6yeyg" path="res://UI/Dialogs/UnsavedChangesDialog.cs" id="1"]
 [ext_resource type="Theme" uid="uid://u5qnpgxqykiv" path="res://UI/Themes/dark/theme.tres" id="3"]
 
 [node name="ExitDialog" type="Window"]

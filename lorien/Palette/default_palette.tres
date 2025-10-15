@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Palette" load_steps=2 format=3 uid="uid://blyimg76eqx3v"]
 
-[ext_resource type="Script" uid="uid://c7dm8btdnraxi" path="res://Palette/Palette.gd" id="1"]
+[ext_resource type="Script" uid="uid://c7dm8btdnraxi" path="res://Palette/Palette.cs" id="1"]
 
 [resource]
 script = ExtResource("1")

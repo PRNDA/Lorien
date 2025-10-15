@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://jow4q8tm6qro"]
 
-[ext_resource type="Script" uid="uid://loc0apus1bml" path="res://UI/Dialogs/NewPaletteDialog.gd" id="2"]
+[ext_resource type="Script" uid="uid://loc0apus1bml" path="res://UI/Dialogs/NewPaletteDialog.cs" id="2"]
 
 [node name="NewPaletteDialog" type="MarginContainer"]
 anchors_preset = 15

@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://cgs8d5y8yrwl0"]
 
 [ext_resource type="Theme" uid="uid://u5qnpgxqykiv" path="res://UI/Themes/dark/theme.tres" id="1_n5v21"]
-[ext_resource type="Script" uid="uid://cg42jml4bfq4k" path="res://UI/Dialogs/SettingsDialog.gd" id="2"]
+[ext_resource type="Script" uid="uid://cg42jml4bfq4k" path="res://UI/Dialogs/SettingsDialog.cs" id="2"]
 
 [sub_resource type="StyleBoxEmpty" id="1"]
 

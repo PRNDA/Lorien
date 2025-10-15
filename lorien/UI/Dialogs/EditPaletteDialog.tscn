@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://6jilea2pwjuk"]
 
-[ext_resource type="Script" uid="uid://yti7ne106t8a" path="res://UI/Dialogs/EditPaletteDialog.gd" id="2"]
+[ext_resource type="Script" uid="uid://yti7ne106t8a" path="res://UI/Dialogs/EditPaletteDialog.cs" id="2"]
 [ext_resource type="PackedScene" uid="uid://dmutbmpcwi5hm" path="res://UI/Components/PaletteButton.tscn" id="3"]
 
 [sub_resource type="StyleBoxFlat" id="1"]
